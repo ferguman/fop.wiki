@@ -4,12 +4,14 @@ fopdw - cloud based control and monitoring dashboard
 
 mti - MQTT broker for fop communications
 
-fws - fop web service - supports API for fop communications
+fws - fop web service - supports API for fop communications. fws is a minsnomer because this site also hosts admin consoles.
 
 fws exposes the following interfaces:
-1) graphql - A GraphQL API for the fop database
+1) admin - The standard Django admin interface for fop db tables
+2) fop - Centralized management console for all fop services
+3) fop_api - REST API for fop clients
 2) image_upload - An image upload/download service for fop clients
-3) admin - The standard Django admin interface for fop db tables
+3) graphql - A GraphQL API for the fop database
 
 fopvue - vue.js based client for fop control and monitoring
 
