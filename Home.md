@@ -3,7 +3,7 @@ The farm operation platform is a collection of projects.
 | Project        | Full Name                 | Description                                                   |
 | :------------- | :-----------------------: | ------------------------------------------------------------: |
 | [fop](https://github.com/ferguman/fop)            | Farm Operation Platform   | Documentation for fop related projects                       |
-| [fopd](https://github.com/ferguman/fopd)   | Put Pipes In              | Like this                                                     |
+| [fopd](https://github.com/ferguman/fopd)   | fop Device       | Like this                                                     |
 
 fopdw - cloud based control and monitoring dashboard
 
