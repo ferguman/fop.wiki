@@ -1,9 +1,9 @@
 The farm operation platform is a collection of projects.
 
-| Project        | Descriptio   | Column 3     |
-| :------------- | :----------: | -----------: |
-|  Cell Contents | More Stuff   | And Again    |
-| You Can Also   | Put Pipes In | Like this \| |
+| Project        | Full Name                 | Description                                                   |
+| :------------- | :-----------------------: | ------------------------------------------------------------: |
+| fop            | Farm Operation Platform   | Documentation for fop related projects                        |
+| You Can Also   | Put Pipes In              | Like this                                                     |
 
 fopdw - cloud based control and monitoring dashboard
 
