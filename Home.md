@@ -9,11 +9,10 @@ The farm operation platform is a collection of projects.
 | [fopwc](https://github.com/ferguman/fopwc) | fop web client | fop user vue based web client |
 | [fopws](https://github.com/ferguman/fopws) | fop web services (aka fopdw) | fop cloud APIs |
 | [Mender post-processor](https://github.com/ferguman/fopd_mender_post_process) | | Post-process Mender image and artifact files to ensure fopd compatibility.|
+| [openag-firmware](https://github.com/ferguman/openag-firmware) | | Micro-controller code that supports configuration of custom sensors and actuators.  Currently runs on Arduino Mega 2560 |
 
 
-fopdw - cloud based control and monitoring dashboard
 
-mti - MQTT broker for fop communications
 
 fws - fop web service - supports API for fop communications. fws is a minsnomer because this site also hosts admin consoles.
 
@@ -28,4 +27,4 @@ fopvue - vue.js based client for fop control and monitoring
 
 fopd - fop device sofware for local raspberry pi based controllers
 
-openag-firmware - micro-controller code that supports configuration of custom sensors and actuators.  Currently runs on Arduino Mega 2560.
+openag-firmware - .
