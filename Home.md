@@ -2,9 +2,9 @@ The farm operation platform is a collection of projects.
 
 | Project        | Full Name                 | Description                                                  |
 | :------------- | :----------------------- | :------------------------------------------------------------ |
-| [fop](https://github.com/ferguman/fop) | Farm Operation Platform | Documentation for fop related projects |
-| [fopd](https://github.com/ferguman/fopd) | fop Device <br> | Device controller that can control hardware, read sensors, communicate via MQTT, communicate via the fop cloud API. Includes OTA update client and local web site for configuration and control. |
-| [Mender post-processor](https://github.com/ferguman/fopd_mender_post_process) | | Post process Mender image and artifact files to make them compatible fop devices.|
+| [fop](https://github.com/ferguman/fop) | farm operation platform | Documentation for fop related projects |
+| [fopd](https://github.com/ferguman/fopd) | fop device <br> | Device controller that can control hardware, read sensors, communicate via MQTT, communicate via the fop cloud API. Includes OTA update client and local web site for configuration and control. |
+| [mender post-processor](https://github.com/ferguman/fopd_mender_post_process) | | Post process Mender image and artifact files to make them compatible fop devices.|
 
 fopdw - cloud based control and monitoring dashboard
 
