@@ -3,8 +3,8 @@ The farm operation platform is a collection of projects.
 | Project        | Full Name                 | Description                                                   |
 | :------------- | :----------------------- | :------------------------------------------------------------ |
 | [fop](https://github.com/ferguman/fop) | Farm Operation Platform | Documentation for fop related projects |
-| [fopd](https://github.com/ferguman/fopd) | fop Device | Device controller that can control hardware, read<br> |
-| | | sensors, communicate via MQTT (and/or the fop cloud API) |
+| [fopd](https://github.com/ferguman/fopd) | fop Device | Device controller that can control hardware, read<br>
+sensors, communicate via MQTT (and/or the fop cloud API) |
 
 fopdw - cloud based control and monitoring dashboard
 
